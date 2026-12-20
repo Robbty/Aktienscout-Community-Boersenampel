@@ -129,6 +129,21 @@ oder im Circle gekauft/verkauft wird:
 > Prüfung seltener. Im Stromsparmodus darf sich Android zusätzlich Zeit lassen.
 > Die Meldung kommt also meist innerhalb einer Stunde, manchmal auch später.
 
+Gut zu wissen:
+
+- Gemeldet wird bei der Ampel jede Änderung (Farbwechsel, neue, bearbeitete oder
+  entfernte Aktie), beim Circle jeder Kauf und Verkauf.
+- Circle-Meldungen gibt es nur, wenn du Mitglied im Circle bist.
+- **„Beenden erzwingen"** (in den Android-Einstellungen bei der App) stoppt die
+  Prüfung, bis du die App wieder öffnest. Einfach zum Startbildschirm wechseln
+  schadet nicht.
+- Manche Handy-Hersteller stoppen Apps im Hintergrund strenger als Android
+  selbst, etwa beim Wegwischen aus der Liste der zuletzt benutzten Apps. Kommen
+  bei dir nach Schritt 3 trotzdem keine Meldungen: Auf
+  **[dontkillmyapp.com](https://dontkillmyapp.com)** auf den Namen deines
+  Herstellers tippen – dort steht, welche Einstellung bei ihm zusätzlich nötig
+  ist (Seite auf Englisch).
+
 ## Updates – kommen von selbst 🔄
 
 Wenn es eine neue Version gibt, zeigt die App oben einen Hinweis:

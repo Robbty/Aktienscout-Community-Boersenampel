@@ -10,6 +10,7 @@
 - **Firefox: Die Ampel bleibt jetzt dauerhaft.** Das Add-on ist von Mozilla signiert und wird mit einem Klick auf einen Link installiert – kein erneutes Laden mehr nach jedem Firefox-Start. Neue Versionen holt sich Firefox künftig von selbst. Nötig ist Firefox 140 oder neuer.
 - Erweiterung und Android-App tragen jetzt dieselbe Versionsnummer.
 - Doku: Anleitung für Firefox neu geschrieben (Installation per Link, Hilfe falls Firefox die Datei nur herunterlädt, automatische Updates). Der Weg über `about:debugging` steht für Entwickler in der README.
+- Doku: Neuer Abschnitt „Wann kommen Benachrichtigungen?" in der Anleitung (20.12.2026) – Meldungen kommen nur, solange der Browser läuft (Windows/Linux: ein Fenster offen lassen, Mac: bis zum Beenden); Verpasstes meldet die Ampel beim nächsten Start; dazu eine Liste zum Prüfen, falls keine Meldung kommt.
 
 ## App 0.8.2 – 31.08.2026
 - Neu: **Circle-Gesamtübersicht** („📈 Verlauf" neben „Auswertung"): Kurven vom ersten Kauf bis heute – Kaufvolumen, eingesetztes Kapital, aktuell im Markt, Portfolio-Wert zum Tageskurs, 1.500 €/Woche × 10, realisierte Gewinne, Potenzial, Kosten – einzeln ein-/ausblendbar, Zeitraum wie bei den Kurs-Charts (plus „1J").
@@ -19,6 +20,7 @@
 ## App 0.8.5 – 31.08.2026
 - Behoben: Auf schmalen Bildschirmen (Handy) war das Verlauf-Fenster etwas größer als der Bildschirm – jetzt brechen die Zeitraum-Knöpfe um, die Kurven-Schalter scrollen bei Platznot, nichts ragt mehr hinaus.
 - Doku: App-Anleitung berichtigt (12.11.2026) – die App prüft im Hintergrund etwa einmal pro Stunde, nicht „frühestens alle 15 Minuten"; ein kürzerer Abstand bei „Prüfen alle … Min." ändert daran nichts.
+- Doku: App-Anleitung ergänzt (20.12.2026) – was gemeldet wird, Circle-Meldungen nur für Circle-Mitglieder, „Beenden erzwingen" stoppt die Prüfung, Hilfe für Handys mit besonders strengem Akkusparen.
 
 ## 0.8.4 – 31.08.2026
 - Chart- und Verlauf-Fenster passen sich kleinen Fenstern an: Zeitraum-Knöpfe brechen unter den Titel um, die Legende scrollt bei Platznot innen, die Seite wird nie größer als das Fenster.

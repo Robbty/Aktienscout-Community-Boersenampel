@@ -241,6 +241,34 @@ Deine Einstellungen und die Chronik **bleiben erhalten**. 👍
 
 ---
 
+## Wann kommen Benachrichtigungen? 🔔
+
+Die Ampel prüft von selbst – ab Werk alle 60 Minuten, einstellbar unten bei „Prüfen alle … Min.".
+Findet sie etwas Neues, meldet sie sich mit einer Benachrichtigung:
+
+- **Ampel:** Eine Aktie wechselt die Farbe, kommt neu dazu, wird bearbeitet oder entfernt.
+- **Circle:** Es wird gekauft oder verkauft.
+
+**Wichtig: Das klappt nur, solange dein Browser läuft.** Ob er nach dem Schließen weiterläuft, hängt vom Rechner ab:
+
+- 💻 **Windows und Linux:** Mit dem letzten Fenster ist der Browser ganz beendet – dann kommen keine Meldungen. Lass ein Browserfenster offen (es darf minimiert sein), dann meldet sich die Ampel weiter.
+- 🍏 **Mac:** Schließt du nur die Fenster (roter Punkt), läuft der Browser weiter und meldet sich auch. Erst nach **Beenden** (⌘Q) ist Schluss.
+
+**Verpasst du dadurch etwas?** Nein. Beim nächsten Browserstart prüft die Ampel sofort und meldet alles, was sich in der Zwischenzeit geändert hat. Hat dein Rechner geschlafen, holt sie die Prüfung nach dem Aufwachen nach.
+
+**Es kommt trotzdem keine Meldung?** Dann prüfe der Reihe nach:
+
+1. Du bist im Browser bei skool.com angemeldet.
+2. Für Circle-Meldungen bist du Mitglied im Circle.
+3. Dein Rechner lässt Benachrichtigungen des Browsers zu:
+   - **Windows 11:** **Einstellungen → System → Benachrichtigungen**. Der Schalter „Benachrichtigungen" oben muss an sein, darunter in der Liste auch der Schalter deines Browsers. (Windows 10: **Einstellungen → System → Benachrichtigungen und Aktionen**.)
+   - **Mac:** **Systemeinstellungen → Mitteilungen**, dort deinen Browser anklicken und „Mitteilungen erlauben" einschalten.
+4. „Nicht stören" ist aus (Windows: auf derselben Einstellungsseite; Mac: „Fokus" im Kontrollzentrum oben rechts).
+
+> 📱 Meldungen, ohne dass ein Computer läuft, gibt es mit der **Android-App** – sie prüft auf Wunsch auch bei geschlossener App: [Anleitung für die App](ANLEITUNG-APP.md).
+
+---
+
 ## Kurz gefragt
 
 **Es zeigt nichts an. 😟**
