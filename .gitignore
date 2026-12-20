@@ -32,10 +32,10 @@ web-ext-artifacts/
 # Das Repo ist öffentlich — diese Datei darf nie committet werden.
 .amo-credentials
 
-# Lokale Planungs-Notizen (Phase 2/3, Kurs-APIs, Fenster-/Speicher-Optionen)
+# Hinweisdateien auf den privaten Planungsordner (nur lokal). Notizen, Pläne und
+# Übergaben liegen seit 20.12.2026 außerhalb des Repos; den Ordner nennt post_info.py.
 NOTIZEN-PLANUNG.md
 
-# Interne Arbeitsnotizen (nur lokal, nie pushen)
 Handoff-rollover.md
 
 # Merkdatei von web-ext sign im signierten Ordner (gehört nicht ins Paket)
